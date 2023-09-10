@@ -1,1 +1,1 @@
-Welcome to the c346-fa23-project-team-rocket wiki!
+Welcome to the Project Team Rocket wiki!
